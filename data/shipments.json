@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1694cc64-7cd6-4ab1-af9c-91207d7a845e",
+    "trackingCode": "TRK-397302-2949",
+    "senderName": "John",
+    "receiverName": "Doe",
+    "receiverContact": "asualosamuel4@gmail.com",
+    "productDescription": "A Box",
+    "weight": "10.5 kg",
+    "originAddress": "iran",
+    "destinationAddress": "uk",
+    "status": "Out for Delivery",
+    "createdAt": "2026-12-11T12:28:37.170Z",
+    "estimatedDelivery": "2026-12-16T12:28:37.170Z",
+    "checkpoints": [
+      {
+        "id": "18bd674f-9f55-4dba-89b1-e862b7255ef7",
+        "location": "iran",
+        "status": "Out for Delivery",
+        "note": "soon to be delivered",
+        "timestamp": "2026-12-12T12:29:00.000Z"
+      },
+      {
+        "id": "a09cbcc6-9484-42f3-a9af-3c0f36d5d999",
+        "location": "iran",
+        "status": "Order Created",
+        "note": "Shipment registered and ready for processing.",
+        "timestamp": "2026-12-11T12:28:37.170Z"
+      }
+    ]
+  }
+]

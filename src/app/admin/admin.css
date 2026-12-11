@@ -1,0 +1,14 @@
+.admin-nav-actions{display:flex;align-items:center;gap:18px}
+.logout-button{border:1px solid #d5e0e3;border-radius:7px;background:#fff;color:#1a6872;font-weight:700;padding:8px 12px;cursor:pointer}
+.login-page{min-height:100vh;background:#f4f8fa}
+.login-card{width:min(420px,calc(100% - 32px));margin:72px auto;background:#fff;border:1px solid #e8eef0;border-radius:14px;padding:32px;box-shadow:0 12px 40px rgba(31,78,89,.08)}
+.login-card>.brand-mark{margin-bottom:20px}
+.login-card .eyebrow{margin-bottom:8px}
+.login-card h1{font-size:27px;margin:0;color:#18253a}
+.login-description{color:#738096;font-size:14px;margin:8px 0 24px}
+.login-card label{display:block;color:#667386;font-size:12px;font-weight:700;margin-bottom:7px}
+.login-card input{height:44px;width:100%;border:1px solid #dde4e8;border-radius:7px;padding:0 12px;font:inherit;outline:none}
+.login-card input:focus{border-color:#69aeb4}
+.login-card .create-button{width:100%;margin-top:16px}
+.login-card .error{font-size:13px;margin:10px 0 0}
+@media(max-width:560px){.admin-nav-actions{gap:10px}.login-card{margin-top:40px;padding:24px}}
